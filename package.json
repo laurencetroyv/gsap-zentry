@@ -22,6 +22,6 @@
   },
   "devDependencies": {
     "@iconify-json/typcn": "^1.2.2",
-    "vite-plus": "^1.5.0"
+    "vite-plus": "^1.5.1"
   }
 }
